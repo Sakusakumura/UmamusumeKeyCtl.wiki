@@ -2,6 +2,8 @@
 
 UmamusumeKeyCtlは、DMM版ウマ娘をキーボードから操作できるようにするアプリケーションです。
 
+## [使い方](https://github.com/Sakusakumura/UmamusumeKeyCtl/wiki/%E4%BD%BF%E3%81%84%E6%96%B9)
+
 ## インストール
 
 ReleasesページからumamusumeKeyCtl_[version].zipをダウンロードして解凍し、解凍されたフォルダを好きな場所に移動してください。  
